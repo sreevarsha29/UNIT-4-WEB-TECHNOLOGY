@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Food</title>
+<link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+
+<nav>
+<h2>Bite Bliss 🍔</h2>
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="order.html">Order</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<h1>Place Your Order</h1>
+
+<div class="order-container">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+<form id="orderForm">
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="text" id="address" placeholder="Delivery Address">
+
+<select id="food">
+<option value="">Select Food</option>
+<option>Pizza</option>
+<option>Burger</option>
+<option>Pasta</option>
+<option>Fries</option>
+</select>
+
+<button type="submit">Order Now</button>
+
+</form>
+
+</div>
+
+<p id="msg"></p>
+<h3 id="timer"></h3>
+
+<script src="order.js"></script>
+
+</body>
+</html>

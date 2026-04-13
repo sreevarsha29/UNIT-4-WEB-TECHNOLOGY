@@ -1,0 +1,72 @@
+body{
+font-family:Arial;
+margin:0;
+text-align:center;
+background:#fff5f0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+background:#ff6b6b;
+padding:15px 30px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+background:#ffe0d6;
+}
+
+.hero h1{
+font-size:45px;
+color:#333;
+}
+
+.hero p{
+font-size:20px;
+}
+
+button{
+padding:12px 25px;
+background:#ff6b6b;
+color:white;
+border:none;
+font-size:16px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#ff3b3b;
+}
+
+.slider{
+margin-top:30px;
+}
+
+.slider img{
+width:70%;
+height:350px;
+border-radius:10px;
+transition:1s;
+}
+
+#offer{
+font-size:22px;
+color:green;
+margin-top:20px;
+opacity:0;
+transition:1s;
+}
